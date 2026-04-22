@@ -73,7 +73,7 @@ function makeFlower(){
      e('a-cylinder',{color:'#388E3C',radius:'0.003',height:'0.042',position:'0 -0.033 0'}),
      e('a-sphere',{color:'#4CAF50',radius:'0.01',scale:'1.6 0.55 0.3',position:'0.016 -0.026 0'}),
     ]);
-  return e('a-entity',{position:'-0.318 0.071 0.06',scale:'3.5 3.5 3.5'},[inner]);
+  return e('a-entity',{position:'-0.318 0.071 0.06',scale:'1.8 1.8 1.8'},[inner]);
 }
 
 function makeBee(){
@@ -93,7 +93,7 @@ function makeBee(){
     e('a-sphere',{color:'#111',radius:'0.005',position:'0.009 0.01 0.023'}),
   ]);
   const bounce=e('a-entity',{animation:ani('position','0 0 0','0 0.012 0',400,{dir:'alternate',ease:'easeInOutSine'})},[body]);
-  return e('a-entity',{position:'-0.131 0.071 0.06',scale:'3.4 3.4 3.4'},[bounce]);
+  return e('a-entity',{position:'-0.131 0.071 0.06',scale:'1.8 1.8 1.8'},[bounce]);
 }
 
 function makeTree(){
@@ -103,7 +103,7 @@ function makeTree(){
     e('a-cone',{color:'#388E3C','radius-bottom':'0.030','radius-top':'0',height:'0.044',position:'0 0.022 0'}),
     e('a-cone',{color:'#43A047','radius-bottom':'0.022','radius-top':'0',height:'0.036',position:'0 0.038 0'}),
   ]);
-  return e('a-entity',{position:'-0.325 -0.225 0.06',scale:'3.5 3.5 3.5'},[sway]);
+  return e('a-entity',{position:'-0.325 -0.225 0.06',scale:'1.8 1.8 1.8'},[sway]);
 }
 
 function makeSun(){
@@ -119,7 +119,7 @@ function makeSun(){
     e('a-sphere',{color:'#E65100',radius:'0.004',position:'-0.008 0.006 0.021'}),
     e('a-sphere',{color:'#E65100',radius:'0.004',position:'0.008 0.006 0.021'}),
   ]);
-  return e('a-entity',{position:'-0.138 -0.225 0.06',scale:'3.5 3.5 3.5'},[face,rays]);
+  return e('a-entity',{position:'-0.138 -0.225 0.06',scale:'1.8 1.8 1.8'},[face,rays]);
 }
 
 function makeCar(){
@@ -144,7 +144,7 @@ function makeCar(){
     ...smokes,
   ]);
   const slide=e('a-entity',{animation:ani('position','-0.02 0 0','0.02 0 0',2200,{dir:'alternate',ease:'easeInOutSine'})},[body]);
-  return e('a-entity',{position:'0.169 0.071 0.06',scale:'3.5 3.5 3.5'},[slide]);
+  return e('a-entity',{position:'0.169 0.071 0.06',scale:'1.8 1.8 1.8'},[slide]);
 }
 
 function makeFactory(){
@@ -160,7 +160,7 @@ function makeFactory(){
           {ease:'linear',delay:ci*320+j*130})}));
     }
   });
-  return e('a-entity',{position:'0.362 0.071 0.06',scale:'3.2 3.2 3.2'},[
+  return e('a-entity',{position:'0.362 0.071 0.06',scale:'1.8 1.8 1.8'},[
     e('a-box',{color:'#78909C',width:'0.057',height:'0.052',depth:'0.04'}),
     e('a-box',{color:'#607D8B',width:'0.026',height:'0.036',depth:'0.036',position:'0.038 -0.008 0'}),
     e('a-box',{color:'#FFCC02',width:'0.009',height:'0.009',depth:'0.002',position:'-0.012 0.005 0.021'}),
@@ -186,7 +186,7 @@ function makeSmog(){
   }
   const spin=e('a-entity',{animation:ani('rotation','0 0 0','0 0 360',9000,{ease:'linear'})},[...parts]);
   const float=e('a-entity',{animation:ani('position','0 0 0','0 0.012 0',2200,{dir:'alternate',ease:'easeInOutSine'})},[spin]);
-  return e('a-entity',{position:'0.172 -0.225 0.06',scale:'3.6 3.6 3.6'},[float]);
+  return e('a-entity',{position:'0.172 -0.225 0.06',scale:'1.8 1.8 1.8'},[float]);
 }
 
 function makePollution(){
@@ -206,7 +206,7 @@ function makePollution(){
     e('a-plane',{color:'#3E2723',width:'0.065',height:'0.04',opacity:'0.7',position:'0 0 0.001'}),
     ...debris,
   ]);
-  return e('a-entity',{position:'0.360 -0.225 0.06',scale:'3.5 3.5 3.5'},[wave]);
+  return e('a-entity',{position:'0.360 -0.225 0.06',scale:'1.8 1.8 1.8'},[wave]);
 }
 
 function makeEarth(){
@@ -232,7 +232,7 @@ function makeEarth(){
     ...healthPatches,...damagePatches,
   ]);
   const spin=e('a-entity',{animation:ani('rotation','0 0 0','0 360 0',8000,{ease:'linear'})},[globe]);
-  return e('a-entity',{position:'0 -0.097 0.05',scale:'5 5 5'},[spin]);
+  return e('a-entity',{position:'0 -0.097 0.05',scale:'2.8 2.8 2.8'},[spin]);
 }
 
 /* ── main ────────────────────────────────────────────────────────────── */
